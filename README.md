@@ -30,8 +30,8 @@ project-meme-app/
 ├── index.css
 ├── index.js
 ├── data.js
-└── images/
-└── (meme images and pumpkin icon)
+└── images/     # cat images + GIFs + pumpkin icon
+
 
 
 ---
